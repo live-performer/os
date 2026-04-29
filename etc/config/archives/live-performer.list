@@ -1,0 +1,3 @@
+deb https://ppa.launchpadcontent.net/live-performer-os/@CHANNEL/ubuntu @BASECODENAME main 
+deb-src https://ppa.launchpadcontent.net/live-performer-os/@CHANNEL/ubuntu @BASECODENAME main 
+

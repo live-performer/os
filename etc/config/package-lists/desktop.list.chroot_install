@@ -1,0 +1,5 @@
+# elementary meta packages
+live-performer-desktop
+
+@XORG_HWE
+@KERNEL_HEADERS
